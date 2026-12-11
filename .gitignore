@@ -1,0 +1,15 @@
+node_modules
+dist
+demo/saida
+*.log
+
+# Senha, ligação com a Vercel e cadastros: nunca no GitHub.
+.env
+.env*.local
+.vercel
+dados
+
+# Com o endereço do site no ar, ou com telas de teste.
+cartaz-confra.pdf
+qa-report.md
+qa-screens

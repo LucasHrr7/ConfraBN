@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f4f5f3" />
+    <!-- Tema antes do React montar (design.md §2.1): sem isto a tela pisca
+         clara e depois escurece. Mesma chave e mesma regra de src/lib/theme.ts.
+         O Painel Benenutri abre o sistema com ?tema=dark|light: vale como
+         preferência e é gravado aqui. Na primeira carga dentro do iframe a
+         origem do painel vai para sessionStorage (o referrer se perde ao
+         navegar); src/lib/theme.ts lê de lá para escutar e avisar o painel. -->
+    <script src="/tema.js"></script>
+    <meta name="description" content="Leia o QR, informe nome e CPF e descubra a sua mesa na confraternização." />
+    <meta name="robots" content="noindex" />
+    <title>Sua mesa na confra | Benenutri</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
